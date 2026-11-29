@@ -45,8 +45,8 @@ Do not broaden the supported-format matrix before adding fixtures and validation
    must contain the exact wrapper and build scripts corresponding to the binary.
 6. Verify the public assets and checksums after upload.
 
-CI builds and tests pull requests but has no publishing credentials. Creating a
-tag or running CI does not automatically publish to npm. If an npm release is
-added later, configure trusted publishing and preserve source availability.
+CI builds and tests pull requests, including the release packaging command.
+Build the release bundle locally for the tagged prerelease. If an npm release
+is added later, configure trusted publishing and preserve source availability.
 
 Contributions are licensed GPL-3.0-or-later. Preserve upstream copyright notices.
